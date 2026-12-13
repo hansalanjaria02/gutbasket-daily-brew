@@ -1,0 +1,3 @@
+id: kb-007
+topic: returns
+text: Unopened products can be returned within 7 days of delivery. Opened cold brew bottles cannot be returned for hygiene reasons. If the product arrives damaged, share a photo with the support team for a replacement or refund.

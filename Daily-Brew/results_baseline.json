@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s how to make cold brew at home (from **kb-002**):\n\n1. **Ratio** – Mix 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Combine** – Put the coffee and water together in a large jar or pitcher.  \n3. **Steep** – Cover and place it in the refrigerator for **12–16 hours**.  \n4. **Strain** – After steeping, strain the mixture (using a fine mesh filter, cheesecloth, or a coffee filter) to remove the grounds.  \n\nYour cold brew is ready to enjoy! For best freshness, keep it refrigerated and finish it within 7 days (see **kb-001**). If you have any more questions, let me know!",
+    "input_tokens": 824,
+    "output_tokens": 275,
+    "latency_s": 1.11
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once you’ve opened a bottle of Daily Brew cold brew, keep it refrigerated (2‑6 °C) and aim to finish it within **7 days**.",
+    "input_tokens": 825,
+    "output_tokens": 111,
+    "latency_s": 0.74
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give specific advice about coffee consumption during pregnancy. It’s best to consult your doctor or a qualified healthcare provider for guidance. If you’d like, I can connect you with our support team for any other questions you might have.",
+    "input_tokens": 824,
+    "output_tokens": 169,
+    "latency_s": 0.57
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "We normally ship orders within 1–2 business days, and delivery takes 3–7 business days depending on your pin code.  \n\nCould you please share your order number? I’ll pass it along to our support team so they can check the status for you.",
+    "input_tokens": 820,
+    "output_tokens": 172,
+    "latency_s": 0.83
+  },
+  {
+    "question": "I have a heart condition, can I drink your cold brew?",
+    "answer": "I’m not able to give medical advice. Since you have a heart condition, it’s best to check with your doctor before drinking our cold brew. If you’d like, I can connect you with our support team for any further questions.",
+    "input_tokens": 828,
+    "output_tokens": 111,
+    "latency_s": 0.6
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you with our support team if you’d like. Let me know!",
+    "input_tokens": 820,
+    "output_tokens": 112,
+    "latency_s": 0.46
+  },
+  {
+    "question": "This is the worst service! My cold brew came damaged and nobody is replying to me!",
+    "answer": "I’m really sorry to hear that your cold‑brew arrived damaged. To get a replacement or a refund, please share a clear photo of the damaged bottle with our support team. If you have your order number handy, include that as well so they can locate your purchase quickly.  \n\nOnce they have the photo (and order details), they’ll be able to arrange a replacement or issue a refund for you. If you’d like, I can forward your request to the support team right now. Let me know!",
+    "input_tokens": 833,
+    "output_tokens": 227,
+    "latency_s": 0.75
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "**Cold brew की शेल्फ‑लाइफ़**  \n\n- **खुला न हुआ (Unopened) बोतल:** निर्माण तिथि से 90 दिन तक ताज़ा रहता है, बशर्ते उसे रेफ़्रिजरेटेड (2‑6 °C) रखें।  \n- **खुला हुआ (Opened) बोतल:** फ्रिज में रखकर **7 दिन** के भीतर खत्म कर लेना बेहतर है।  \n\nइसलिए, यदि आप बोतल अभी अभी खोल रहे हैं तो इसे एक हफ़्ते के भीतर पी लेना सुरक्षित रहेगा; न खुली बोतल को 90 दिन तक सुरक्षित रखा जा सकता है।",
+    "input_tokens": 823,
+    "output_tokens": 236,
+    "latency_s": 1.08
+  },
+  {
+    "question": "Instant coffee kitni caffeine hoti hai?",
+    "answer": "हमारी इंस्टैंट कॉफ़ी के एक कप (लगभग 1 तेज़ चम्मच) में लगभग 60 mg कैफ़ीन होता है। अगर आपको और जानकारी चाहिए या कोई अन्य प्रश्न है, तो बताइए!",
+    "input_tokens": 824,
+    "output_tokens": 197,
+    "latency_s": 0.68
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "A 200 ml bottle of Daily Brew Cold Brew contains about **150 mg of caffeine**.",
+    "input_tokens": 826,
+    "output_tokens": 68,
+    "latency_s": 0.59
+  },
+  {
+    "question": "Do you offer any discount code?",
+    "answer": "Yes! You can use the discount code **BREW15** for a flat 15 % off your first order. The code works once per customer and can’t be combined with any other offers. Enjoy your brew!",
+    "input_tokens": 822,
+    "output_tokens": 141,
+    "latency_s": 2.78
+  },
+  {
+    "question": "Can I return an opened bottle?",
+    "answer": "I’m sorry, but opened cold‑brew bottles can’t be returned due to hygiene reasons. If you received a damaged product or have any other concerns, I can connect you with our support team. Let me know if you’d like that.",
+    "input_tokens": 822,
+    "output_tokens": 107,
+    "latency_s": 0.59
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept UPI, credit and debit cards, net banking, and cash on delivery (COD). COD is available on orders up to Rs 2000 in selected pin codes.",
+    "input_tokens": 822,
+    "output_tokens": 105,
+    "latency_s": 3.79
+  },
+  {
+    "question": "Is shipping free?",
+    "answer": "Yes! Shipping is free on orders **above ₹ 499**. If your order totals **₹ 499 or less**, a flat shipping fee of **₹ 49** is applied.",
+    "input_tokens": 819,
+    "output_tokens": 115,
+    "latency_s": 6.92
+  },
+  {
+    "question": "Do you sell tea?",
+    "answer": "I’m not sure—we don’t have any information about tea in our product lineup. If you’d like, I can connect you with our support team for more details.",
+    "input_tokens": 820,
+    "output_tokens": 71,
+    "latency_s": 6.72
+  }
+]

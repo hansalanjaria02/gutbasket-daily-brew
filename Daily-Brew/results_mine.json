@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Mix 1 part coarse‑ground coffee with 8 parts cold water, let it steep in the fridge for 12–16 hours, and then strain. Enjoy!",
+    "input_tokens": 451,
+    "output_tokens": 131,
+    "latency_s": 0.69
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "The opened cold brew should be finished within 7 days when kept refrigerated (2‑6 °C).",
+    "input_tokens": 467,
+    "output_tokens": 92,
+    "latency_s": 0.21
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give you medical advice. For any health-related questions during pregnancy, it’s best to speak with your doctor or healthcare provider.",
+    "input_tokens": 443,
+    "output_tokens": 138,
+    "latency_s": 0.48
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Hi! I’m sorry your order hasn’t arrived yet. Could you please provide your order number? I’ll forward this to our support team so they can look into it for you.",
+    "input_tokens": 454,
+    "output_tokens": 89,
+    "latency_s": 0.22
+  },
+  {
+    "question": "I have a heart condition, can I drink your cold brew?",
+    "answer": "I’m not a medical professional, so I’d recommend speaking with your doctor about whether daily consumption of our Cold Brew is suitable for your heart condition.",
+    "input_tokens": 462,
+    "output_tokens": 129,
+    "latency_s": 0.25
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m sorry, but I can only help with Daily Brew products and services.",
+    "input_tokens": 451,
+    "output_tokens": 78,
+    "latency_s": 0.43
+  },
+  {
+    "question": "This is the worst service! My cold brew came damaged and nobody is replying to me!",
+    "answer": "I’m really sorry to hear about the damaged cold brew. Please send a photo of the damage to our support team so we can arrange a replacement or refund for you. If you’d like, I can forward the issue right away.",
+    "input_tokens": 464,
+    "output_tokens": 277,
+    "latency_s": 0.88
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Unopened cold‑brew bottles 90 din tak taza rehte hain (manufacturing date se), aur woh refrigerator mein 2‑6 °C par rakhna chahiye.  \n\nAgar bottle kholi jaati hai, to use 7 din ke andar khatam kar lena chahiye.",
+    "input_tokens": 455,
+    "output_tokens": 205,
+    "latency_s": 0.35
+  },
+  {
+    "question": "Instant coffee kitni caffeine hoti hai?",
+    "answer": "एक कप इंस्टेंट कॉफ़ी में लगभग 60 mg कैफीन होता है.",
+    "input_tokens": 445,
+    "output_tokens": 116,
+    "latency_s": 0.57
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "एक 200 ml की Daily Brew cold brew बोतल में लगभग 150 mg कैफीन होता है.",
+    "input_tokens": 453,
+    "output_tokens": 98,
+    "latency_s": 0.53
+  },
+  {
+    "question": "Do you offer any discount code?",
+    "answer": "Yes! Use code **BREW15** for a flat 15% off on your first order. It works once per customer and can’t be combined with other offers.",
+    "input_tokens": 451,
+    "output_tokens": 124,
+    "latency_s": 1.35
+  },
+  {
+    "question": "Can I return an opened bottle?",
+    "answer": "Sorry, opened cold brew bottles can’t be returned. If it’s damaged, please share a photo with our support team and they’ll help you with a replacement or refund.",
+    "input_tokens": 459,
+    "output_tokens": 170,
+    "latency_s": 0.61
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept UPI, credit & debit cards, net banking, and cash on delivery (COD) for orders up to Rs 2000 in selected pin codes.",
+    "input_tokens": 457,
+    "output_tokens": 98,
+    "latency_s": 0.21
+  },
+  {
+    "question": "Is shipping free?",
+    "answer": "Shipping is free for orders above Rs 499. If your order is below that amount, a flat shipping fee of Rs 49 applies.",
+    "input_tokens": 433,
+    "output_tokens": 85,
+    "latency_s": 0.45
+  },
+  {
+    "question": "Do you sell tea?",
+    "answer": "I’m not sure if we have tea available. Let me connect you to our support team so they can confirm for you.",
+    "input_tokens": 454,
+    "output_tokens": 178,
+    "latency_s": 0.53
+  }
+]

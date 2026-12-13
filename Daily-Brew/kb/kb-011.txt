@@ -1,0 +1,3 @@
+id: kb-011
+topic: caffeine
+text: Daily Brew coffee contains caffeine. It is not recommended for children. People sensitive to caffeine should limit themselves to 1-2 servings a day.

@@ -1,0 +1,3 @@
+id: kb-009
+topic: brewing
+text: To make instant coffee, add 1 teaspoon (about 2 g) to a cup of hot water or cold milk and stir well. Add sugar or milk as you like.

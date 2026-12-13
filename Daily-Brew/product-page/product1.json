@@ -1,0 +1,22 @@
+{
+  "name": "Daily Brew Classic Cold Brew, 200 ml x 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "benefits": [
+    "Smooth, low-acidity taste",
+    "Ready to drink, no prep",
+    "Made with 100% Arabica coffee"
+  ],
+  "ingredients": "Water, 100% Arabica coffee. No added preservatives.",
+  "how_to_serve": "Serve chilled over ice, or add milk. Shake well before opening.",
+  "faqs": [
+    {"q": "How long does it last after opening?", "a": "Finish within 7 days, refrigerated at 2-6 C."},
+    {"q": "How much caffeine is in one bottle?", "a": "About 150 mg per 200 ml bottle."},
+    {"q": "Can I return an opened bottle?", "a": "No, opened bottles cannot be returned for hygiene reasons."},
+    {"q": "Is shipping free?", "a": "Free above Rs 499, otherwise Rs 49."}
+  ],
+  "reviews": [
+    {"name": "Asha R", "rating": 5, "text": "Smooth and not bitter. Loved it!"},
+    {"name": "Rohit K", "rating": 4, "text": "Great taste, fast delivery."}
+  ]
+}

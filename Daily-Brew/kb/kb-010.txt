@@ -1,0 +1,3 @@
+id: kb-010
+topic: brewing
+text: For a French press, use 1 part coarse-ground coffee to 15 parts hot water (about 93 C). Steep for 4 minutes, then press the plunger slowly.

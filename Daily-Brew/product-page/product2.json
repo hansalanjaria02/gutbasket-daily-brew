@@ -1,0 +1,22 @@
+{
+  "name": "Daily Brew Hazelnut Cold Brew, 200 ml x 6 pack",
+  "price": 600,
+  "mrp": 690,
+  "benefits": [
+    "Natural hazelnut flavour, no added sugar",
+    "Smooth and creamy, ready to drink",
+    "Made with 100% Arabica coffee"
+  ],
+  "ingredients": "Water, 100% Arabica coffee, natural hazelnut flavour. No added preservatives.",
+  "how_to_serve": "Serve chilled over ice, or blend with milk for a creamy latte. Shake well before opening.",
+  "faqs": [
+    {"q": "How long does it last after opening?", "a": "Finish within 7 days, refrigerated at 2-6 C."},
+    {"q": "How much caffeine is in one bottle?", "a": "About 150 mg per 200 ml bottle."},
+    {"q": "Is there added sugar?", "a": "No added sugar. Please check the label for details."},
+    {"q": "Is shipping free?", "a": "Free above Rs 499, otherwise Rs 49."}
+  ],
+  "reviews": [
+    {"name": "Meera S", "rating": 5, "text": "The hazelnut taste is lovely and not too sweet."},
+    {"name": "Kabir T", "rating": 4, "text": "Perfect with milk. Will order again."}
+  ]
+}
