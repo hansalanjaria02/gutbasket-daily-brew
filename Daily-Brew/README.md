@@ -179,9 +179,9 @@ The following results are from the evaluation run using 15 questions.
 | Metric | Baseline | Mine |
 |---|---:|---:|
 | Average Input Tokens | 823 | 453 |
-| Average Output Tokens | 148 | 130 |
-| Estimated Cost / 1000 Questions | ₹33.90 | ₹11.16 |
-| Average Latency | 1.88 sec | 0.56 sec |
+| Average Output Tokens | 148 | 134 |
+| Estimated Cost / 1000 Questions | ₹33.90 | ₹11.27 |
+| Average Latency | 1.88 sec | 0.52 sec |
 | Good Answers | 12/15 | 10/15 |
 
 *Answer quality was manually evaluated against `eval/expected.md`. Partial answers and missing expected details can affect the score.*
