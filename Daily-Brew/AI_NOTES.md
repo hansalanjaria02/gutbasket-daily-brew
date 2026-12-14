@@ -95,9 +95,9 @@ My reason was that Part B was mandatory and honest measurement was important. Us
 | Metric | Baseline | Optimized |
 |---|---:|---:|
 | Average Input Tokens | 823 | 453 |
-| Average Output Tokens | 148 | 130 |
-| Cost per 1,000 Questions | Rs 33.90 | Rs 11.16 |
-| Average Latency | 1.88 seconds | 0.56 seconds |
+| Average Output Tokens | 155 | 128 |
+| Cost per 1,000 Questions | Rs 34.34 | Rs 11.10 |
+| Average Latency | 1.36 seconds | 3.99 seconds |
 | Good Answers | 12/15 | 10/15 |
 
 **Observation:** The optimized version reduced token usage, estimated cost, and response latency. However, its manually evaluated answer quality was lower than the baseline. This trade-off is reported honestly.
