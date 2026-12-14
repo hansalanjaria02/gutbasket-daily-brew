@@ -1,6 +1,5 @@
 # AI Notes – Gutbasket Assignment
-
-## AI Tool Used
+
 
 ## AI Tools Used
 
