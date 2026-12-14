@@ -87,9 +87,9 @@ python show.py
 | Metric | Baseline | Optimized |
 |---|---:|---:|
 | Average Input Tokens | 823 | 453 |
-| Average Output Tokens | 148 | 130 |
-| Cost per 1,000 Questions | Rs 33.90 | Rs 11.16 |
-| Average Latency | 1.88 seconds | 0.56 seconds |
+| Average Output Tokens | 155 | 128 |
+| Cost per 1,000 Questions | Rs 34.34 | Rs 11.10 |
+| Average Latency | 1.36 seconds | 3.99 seconds |
 | Good Answers | 12/15 | 10/15 |
 
 **Observation:** The optimized version reduces token usage, estimated cost, and latency. However, answer quality is currently lower than the baseline, and this trade-off is reported honestly.
