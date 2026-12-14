@@ -184,6 +184,15 @@ The following results are from the evaluation run using 15 questions.
 | Average Latency | 1.36 sec | 3.99 sec |
 | Good Answers | 12/15 | 10/15 |
 
+
+Estimated Cost Formula:
+
+Cost = (Input Tokens × Input Price + Output Tokens × Output Price) / 1,000,000
+
+Estimated cost per 1,000 questions is calculated using
+the average input and output tokens per question and
+the respective model pricing.
+
 *Answer quality was manually evaluated against `eval/expected.md`. Partial answers and missing expected details can affect the score.*
 
 ## Key Observations
